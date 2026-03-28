@@ -1,0 +1,49 @@
+{
+  "id": "spotify-plugin",
+  "name": "Spotify",
+  "version": "1.0.0",
+  "main": "index.js",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "clientId": {
+        "type": "string"
+      },
+      "clientSecret": {
+        "type": "string"
+      },
+      "redirectPort": {
+        "type": "number",
+        "default": 8080
+      },
+      "redirectUri": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "clientId",
+      "clientSecret"
+    ]
+  },
+  "uiHints": {
+    "clientId": {
+      "label": "Spotify Client ID"
+    },
+    "clientSecret": {
+      "label": "Spotify Client Secret",
+      "sensitive": true
+    },
+    "redirectPort": {
+      "label": "OAuth callback port",
+      "placeholder": "8080"
+    },
+    "redirectUri": {
+      "label": "OAuth redirect URI",
+      "placeholder": "http://localhost:8080/callback"
+    }
+  },
+  "skills": [
+    "skills"
+  ]
+}
